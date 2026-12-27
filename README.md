@@ -1,5 +1,7 @@
 # payments-api-gateway
 
+[![ci](https://github.com/sn77mrk/payments-api-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/sn77mrk/payments-api-gateway/actions/workflows/ci.yml)
+
 A small payments service that exposes one set of business rules through two interfaces: a **REST API** (FastAPI) and a **SOAP 1.1** endpoint, backed by **SQL** (SQLAlchemy; SQLite by default, PostgreSQL through `DATABASE_URL`). It runs under **Gunicorn with Uvicorn workers** on Linux and ships with **bash** scripts, a **Jenkinsfile**, a **Dockerfile** and **Kubernetes** manifests.
 
 It is a learning and portfolio project with synthetic data. It is not connected to any bank.
